@@ -1,0 +1,25 @@
+# PlatformIO build artifacts
+.pio/
+.pioenvs/
+.piolibdeps/
+build/
+*.elf
+*.bin
+*.map
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Claude Code per-machine settings
+.claude/settings.local.json
+
+# claude-peers per-project peer identity (not relevant outside Willy's fleet)
+.claude-peers-agent
+
+# Temp serial dumps
+*.log
